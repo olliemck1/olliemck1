@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+[![Ollie's GitHub stats](https://github-stats-extended.vercel.app/api?username=olliemck1)](https://github.com/stats-organization/github-stats-extended)
 <!--
 **olliemck1/olliemck1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
