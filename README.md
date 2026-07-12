@@ -1,5 +1,6 @@
 ## Hi there 👋
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=olliemck1&layout=compact&langs_count=4&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=olliemck1&layout=compact&langs_count=4&theme=transparent)
+[![trophy](https://github-profile-trophy.vercel.app/?username=olliemck1-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
 <!--
 **olliemck1/olliemck1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
